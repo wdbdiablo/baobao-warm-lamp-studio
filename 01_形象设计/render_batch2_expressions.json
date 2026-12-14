@@ -1,0 +1,222 @@
+{
+  "batch_id": "batch2b_expression_sprites",
+  "project": "抱抱一家·绒绒暖灯企划",
+  "style_bible": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\00_设定与剧本\\角色视觉与设定铁律圣经.md",
+  "notes_for_coordinator": [
+    "Every item specifies AT MOST 3 reference images (leading with the newly locked Batch 1 characters/<char>_hero.png + canonical sheet + top real photo) for 100% cross-pose identity and fabric consistency.",
+    "ALL items use flat solid evenly-lit matte chroma backdrops with ZERO cast floor shadow and ZERO colored bounce light onto plush fur: chroma-green (#45D145) for 6 characters, and STRICTLY chroma violet-magenta (#B042E8) for puffin to protect her turquoise eye rings!",
+    "CRITICAL CANON GUARDRAILS: (1) wangbaobao_sheepish MUST keep full wide muzzle, big horizontal black nose & hanging brick-red tongue — NEVER shrink snout; (2) puffin_sassy MUST keep relaxed warm gentle turquoise eyes — ZERO angry eyebrows; (3) qianhuhu_fierce_cute keeps cute embroidered eyes — ZERO fierce eyebrows/giant fangs; (4) xiaomaodou_calling MUST have ONLY ONE clear teardrop pendant held in paw connected by the red cord to his neck — ZERO second pendant on chest and ZERO glowing magic light!; (5) ALL xiaoxiaopa sprites MUST have BURNT-ORANGE/AMBER eye rings (NEVER turquoise!), orange bill with two fine yellow curved lines + dark charcoal-gray base, narrow black neck line, and NO doctor coat."
+  ],
+  "items": [
+    {
+      "id": "expr_wangbaobao_happy",
+      "character": "wangbaobao",
+      "expression": "happy",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\wangbaobao_happy_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\wangbaobao_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\王抱抱\\王抱抱·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\王抱抱\\wx_camera_1574678326943.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same plush dog Wang Baobao from IMAGE 1: sunny cheerful 'warm welcome' pose, leaning slightly forward with a joyful friendly head tilt and raising his right soft tan front paw enthusiastically to greet family (showing simple black fabric paw tips), ears bouncing slightly with warmth. Preserve IDENTICAL uneven light-tan shaggy looped terry-pile plush texture, VERY broad thick protruding rounded muzzle, large horizontally-oval matte black fabric nose, small widely-spaced dark oval fabric eyes with tiny LOW catchlights, long flat floppy ears, open black mouth with broad long rounded brick-red soft cloth tongue hanging out happily (zero teeth, no clothing, no pendant). Entire plush centered with comfortable margin on all sides. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop far behind the toy, ZERO cast floor shadow, ZERO green spill on fur. Single character only, zero text, zero props."
+    },
+    {
+      "id": "expr_wangbaobao_sheepish",
+      "character": "wangbaobao",
+      "expression": "sheepish",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\wangbaobao_sheepish_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\wangbaobao_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\王抱抱\\王抱抱·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\王抱抱\\IMG_20250731_150927.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same plush dog Wang Baobao from IMAGE 1: slightly sheepish, caught-promising-too-fast pose — head tilted shyly downward-sideways, small dark eyes glancing sideways bashfully, both thick tan front paws tucked shyly together near his lap, floppy ears drooping gently forward. CRITICAL IDENTITY LOCK: MUST keep the EXACT same VERY wide thick rounded muzzle, large horizontally-oval matte black nose, small dark oval eyes with tiny low catchlights, and broad long brick-red cloth tongue hanging naturally out of his black mouth (NEVER shrink his muzzle or nose like tiny-snout drafts; keep him unmistakably Wang Baobao!). Identical light-tan uneven shaggy terry-pile plush, black paw tips, no clothing, no glasses, no pendant. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill on fur. Single character only, zero text, zero props."
+    },
+    {
+      "id": "expr_puffin_sassy",
+      "character": "puffin",
+      "expression": "sassy",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\puffin_sassy_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#B042E8",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\puffin_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\puffin\\puffin·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\puffin\\IMG_20261104_201907.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same plush mother puffin from IMAGE 1: crisp, spirited, lightly sassy 'asking a pointed question' pose — upright vertically-elongated black-and-offwhite plush body leaning briskly forward in three-quarter view with one long flat black plush wing raised decisively out to the side in a lively gesturing pose, orange 3-lobed stitched feet planted firmly. CRITICAL EYE RULE: keep her glossy black eye with vivid TURQUOISE/BLUE-GREEN iris ring completely rounded, lively, and warm — EXPRESS sass purely through posture and lifted wing, STRICTLY ZERO angry eyebrows, ZERO furrowed brow, ZERO fierce glare! Preserve IDENTICAL huge bulbous closed three-color bill (massive bright RED rounded front, vivid YELLOW vertical band, LIGHT GRAY rear panel with upward triangle entering yellow band), black crown/neck, off-white cheeks and belly, no clothes, no bow. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte VIOLET-MAGENTA (#B042E8) backdrop (STRICTLY NOT green!), ZERO cast floor shadow, ZERO purple spill on white fur. Single character only, zero text, zero props."
+    },
+    {
+      "id": "expr_puffin_warm",
+      "character": "puffin",
+      "expression": "warm",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\puffin_warm_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#B042E8",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\puffin_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\puffin\\puffin·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\puffin\\wx_camera_1577225484339.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same plush mother puffin from IMAGE 1: warm, affectionate, welcoming pose — head tilted softly to one side with gentle loving posture, one long flat black plush wing opening gracefully outward as if inviting family to sit closer, upright vertically-elongated black-and-offwhite plush body, bright orange 3-lobed stitched feet. Preserve IDENTICAL glossy black eyes with vivid TURQUOISE/BLUE-GREEN iris ring (soft warm relaxed gaze, zero eyebrows), HUGE bulbous closed three-color bill (bright RED rounded front, vivid YELLOW vertical band, LIGHT GRAY rear panel with upward triangle), off-white cheeks and belly, no clothes, no apron, no bows. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte VIOLET-MAGENTA (#B042E8) backdrop (STRICTLY NOT green!), ZERO cast floor shadow, ZERO purple spill on white fur. Single character only, zero text, zero props."
+    },
+    {
+      "id": "expr_qianhuhu_stylish",
+      "character": "qianhuhu",
+      "expression": "stylish",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\qianhuhu_stylish_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\qianhuhu_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\钱虎虎·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\wx_camera_1714860482307.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same vivid Chinese-RED smooth short micro-velour plush tiger girl Qian Huhu from IMAGE 1: proud, fashion-loving 'looking stylish' pose matching the bottom-left outfit in IMAGE 2 and real photo IMAGE 3 — tilting her big round red head cutely with one cream paw showing off her cute bright YELLOW tiger-face mini crossbody shoulder bag slung across her chest on a yellow fabric strap, plus a delicate thin gold chain with a tiny round gold charm pendant at her chest (no red-rimmed medallion needed here so the yellow crossbody bag shines cleanly). Preserve IDENTICAL huge broad round Chinese-RED head (NEVER orange!), centered black embroidered '王', TWO bright gold-yellow circular forehead dots above eyes, gold satin inner ears, broad butter-yellow chubby lower cheeks, dark flat embroidered eyes with tiny outer lash, dark brown triangle nose, happy red embroidered mouth with pink tongue INSIDE and TWO tiny white upper fangs, curving red tail with rounded black tip, compact short seated body and cream-yellow paws. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill. Single character only, zero text."
+    },
+    {
+      "id": "expr_qianhuhu_banker",
+      "character": "qianhuhu",
+      "expression": "banker",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\qianhuhu_banker_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\qianhuhu_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\钱虎虎·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\IMG_20221118_204649.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same vivid Chinese-RED smooth short micro-velour plush tiger girl Qian Huhu from IMAGE 1: adorable focused 'little treasure-keeper banker' pose matching bottom-center of IMAGE 2 — sitting attentively with BOTH stubby cream-yellow front paws hugging her signature soft red-rimmed gold satin round fabric medallion close against her chest (ornamental red traditional embroidered scroll pattern on gold satin, ZERO garbled text!). Preserve IDENTICAL vivid Chinese-RED micro-velour (NEVER orange!), huge broad round head, centered black '王', TWO gold-yellow forehead dots above eyes, gold satin inner ears, broad butter-yellow chubby cheeks, flat dark embroidered eyes with tiny outer lash, glossy dark brown triangle nose, smiling red mouth with pink tongue INSIDE and TWO tiny white upper fangs, black-tipped curving red tail behind. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill. Single character only, zero text."
+    },
+    {
+      "id": "expr_qianhuhu_fierce_cute",
+      "character": "qianhuhu",
+      "expression": "fierce_cute",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\qianhuhu_fierce_cute_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\qianhuhu_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\钱虎虎·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\IMG_20230919_205318.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same vivid Chinese-RED smooth short micro-velour plush tiger girl Qian Huhu from IMAGE 1: playful feisty 'lightly tigerish / ready to bonk' pose matching bottom-right of IMAGE 2 — body leaning spiritedly forward with one plump cream-yellow front paw raised briskly up in a cute playful 'hey!' gesture, curving red black-tipped tail perked energetically behind. CRITICAL EXPRESSION RULE: keep her EXACT original cute flat dark embroidered eyes, two gold forehead dots, black '王', broad butter-yellow chubby cheeks, and happy little red mouth with TWO tiny white upper fangs — express feistiness ONLY through dynamic forward lean and lifted paw, STRICTLY ZERO harsh angry eyebrows, ZERO claws, ZERO enlarged monster fangs! Vivid Chinese-RED smooth micro-velour (NEVER orange!). Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill. Single character only, zero text, zero props."
+    },
+    {
+      "id": "expr_xiaomaodou_mischievous",
+      "character": "xiaomaodou",
+      "expression": "mischievous",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\xiaomaodou_mischievous_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\xiaomaodou_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·侧脸实拍参考2026-11-04.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same light warm tan uneven matted terry-pile plush puppy Xiao Maodou from IMAGE 1: cheeky, playful 'about to tease Meigu' pose matching bottom-left of IMAGE 2 — sitting with a lively sideways mischievous head tilt, small dark eyes looking cheekily sideways, right soft tan front paw reaching forward playfully (showing black fabric paw tip), slim tan tail out behind. CRITICAL IDENTITY LOCK: COMPACT plump full head-and-jaw contour (NEVER elongated narrow goofy face!), large VERTICALLY-oriented oval matte black fabric nose, CLOSED thin black stitched double-arc smile line (ZERO tongue, ZERO teeth), small widely-spaced dark oval fabric eyes with tiny upper catchlight, flat floppy ears with smooth pale inner fabric. Thin RED CORD around neck holding EXACTLY ONE clean transparent clear waterdrop pendant resting at his chest (zero glow, zero inner beads). Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill. Single character only, zero text."
+    },
+    {
+      "id": "expr_xiaomaodou_aggrieved",
+      "character": "xiaomaodou",
+      "expression": "aggrieved",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\xiaomaodou_aggrieved_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\xiaomaodou_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\IMG_20240811_134227.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same light warm tan uneven matted terry-pile plush puppy Xiao Maodou from IMAGE 1: soft, adorable, pouty 'aggrieved / sniffly after getting gently bonked' pose matching bottom-center of IMAGE 2 — head lowered shyly with floppy ears drooping gently closer to cheeks, both long soft tan front paws tucked shyly inward between his knees (showing black paw tips), small dark eyes looking softly upward with one tiny delicate glistening teardrop near the corner of each eye. CRITICAL IDENTITY LOCK: COMPACT plump full cheeks and jaw (NEVER elongated face!), large VERTICAL oval matte black nose, CLOSED thin black stitched mouth line (slightly soft pouty closed arc, ZERO red tongue, ZERO teeth), thin RED CORD around neck holding EXACTLY ONE clean transparent clear waterdrop pendant visible on chest (zero glow). Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill. Single character only, zero text."
+    },
+    {
+      "id": "expr_xiaomaodou_calling",
+      "character": "xiaomaodou",
+      "expression": "calling",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\xiaomaodou_calling_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\xiaomaodou_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·侧脸实拍参考2026-11-04.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same light warm tan uneven matted terry-pile plush puppy Xiao Maodou from IMAGE 1: earnest dramatic 'pretending to call Great-Grandpa with his heirloom' pose matching bottom-right of IMAGE 2 — sitting up solemnly, raising his right soft tan front paw up beside his cheek/ear to hold his ONE transparent clear waterdrop pendant like a little phone while his other tan front paw gestures out expressively as if explaining his case, small dark eyes peeking slightly sideways to check family's reaction. ABSOLUTE PROP COUNT & PHYSICS IRON RULE: the thin RED CORD goes around his neck and pulls UP to that ONE SINGLE clean transparent clear waterdrop-shaped pendant held in his raised right paw — there MUST BE ZERO SECOND PENDANT hanging on his chest! His chest below the lifted red cord is completely bare tan plush fur! The clear waterdrop pendant has ONLY subtle natural clear-glass reflection, STRICTLY ZERO glowing light, ZERO magic sparkles, ZERO beams, ZERO signal waves! Preserve COMPACT plump full cheeks/jaw (NEVER elongated face!), large VERTICAL oval black nose, CLOSED thin black stitched double-arc mouth (ZERO tongue), floppy ears, slim tan tail. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill. Single character only, zero text."
+    },
+    {
+      "id": "expr_xiaoxiaopa_listening",
+      "character": "xiaoxiaopa",
+      "expression": "listening",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\xiaoxiaopa_listening_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\xiaoxiaopa_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\小小趴·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\IMG_20261104_201939.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same tiny compact plump egg-shaped fluffy black-and-white plush baby puffin Xiao Xiaopa from IMAGE 1: sweet attentive 'listening curiously with gentle head tilt' pose matching bottom-left of IMAGE 2 — tilting her small round head softly to one side in gentle curiosity, short soft flat black wings tucked neatly at her sides, standing on tiny stubby rounded orange fabric feet. CRITICAL DISTINCTION FROM MOTHER: glossy black pupils with warm BURNT-ORANGE / AMBER iris rings (STRICTLY orange-brown, NEVER turquoise!), closed rounded bill with WARM ORANGE front bearing TWO FINE YELLOW embroidered nested inverted-U curved pinstripe arcs + broad DARK CHARCOAL-GRAY rear/base sides + tiny yellow corner accent (NEVER red front, NEVER light gray!), DISTINCT NARROW BLACK NECK COLLAR LINE cleanly separating fluffy white cheeks from fluffy white oval belly. No doctor clothes, no book, no tag. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill on white fur. Single character only, zero text."
+    },
+    {
+      "id": "expr_xiaoxiaopa_reading",
+      "character": "xiaoxiaopa",
+      "expression": "reading",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\xiaoxiaopa_reading_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\xiaoxiaopa_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\小小趴·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\IMG_20261104_201944.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same tiny compact plump egg-shaped fluffy black-and-white plush baby puffin Xiao Xiaopa from IMAGE 1: adorable studious 'reading her herbal notebook' pose matching bottom-center of IMAGE 2 — sitting cozily with BOTH short flat black plush wings gently holding an open small warm kraft-tan cotton-paper herbal notebook in front of her belly, head bowed slightly in sweet concentration (book cover has ONLY a tiny simple drawn green herb-leaf emblem, STRICTLY ZERO Chinese or English letters to prevent garbled text!). CRITICAL DISTINCTION FROM MOTHER: warm BURNT-ORANGE / AMBER iris rings (NEVER turquoise!), closed rounded bill with WARM ORANGE front bearing TWO FINE YELLOW embroidered curved pinstripe arcs + broad DARK CHARCOAL-GRAY base sides, DISTINCT NARROW BLACK NECK COLLAR LINE between white cheeks and white belly, tiny stubby rounded orange feet. STRICTLY NO white doctor coat, NO stethoscope, NO needles, NO manufacturer tag. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill on white fur. Single character only, zero text."
+    },
+    {
+      "id": "expr_xiaoxiaopa_warm",
+      "character": "xiaoxiaopa",
+      "expression": "warm",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\xiaoxiaopa_warm_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\xiaoxiaopa_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\小小趴·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\合照\\wx_camera_1714860542979.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same tiny compact plump egg-shaped fluffy black-and-white plush baby puffin Xiao Xiaopa from IMAGE 1: tender soothing 'quiet companionship' pose matching bottom-right of IMAGE 2 — leaning gently sideways with one short flat black plush wing softly extended outward in a comforting gesture, tiny stubby rounded orange feet settled warmly. CRITICAL DISTINCTION FROM MOTHER: warm BURNT-ORANGE / AMBER iris rings (NEVER turquoise!), closed rounded bill with WARM ORANGE front bearing TWO FINE YELLOW embroidered nested inverted-U curved pinstripe arcs + broad DARK CHARCOAL-GRAY base sides, DISTINCT NARROW BLACK NECK COLLAR LINE between white cheeks and white belly, super fluffy plump egg-shaped body. No clothes, no tag. Entire plush centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill on white fur. Single character only, zero text."
+    },
+    {
+      "id": "expr_boboge_listening",
+      "character": "boboge",
+      "expression": "listening",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\boboge_listening_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\boboge_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\波波哥·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\波波哥和焙焙鸡·融合设定图V0.3.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same handmade humanoid plush cloth doll Bobo Ge from IMAGE 1: warm, wryly amused 'listening earnestly and playing along' pose — head tilted thoughtfully to one side, thick dark embroidered eyebrows raised a subtle touch with an extra-warm amused CLOSED-mouth stitched smile (ZERO visible teeth!), one rounded warm-beige plush mitten hand raised gently near his chin/chest in a calm thoughtful listening gesture while his other arm relaxes at his side. Preserve IDENTICAL V0.1 black side-parted short plush hair, matte warm-beige short velour face, narrow dark-brown embroidered eyes, small fabric nose; IDENTICAL V0.2 seamless fine-gauge cashmere crewneck pullover (medium cornflower-blue torso + powder sky-blue long sleeves and ribbed crewneck + DARK NAVY ribbed cuffs, no zipper/pockets/logos), charcoal-gray fabric trousers, dark charcoal rounded cloth shoes. Entire doll centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill. Single character only, zero text."
+    },
+    {
+      "id": "expr_beibeiji_beckoning",
+      "character": "beibeiji",
+      "expression": "beckoning",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\expr\\beibeiji_beckoning_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\beibeiji_hero.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\焙焙鸡·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\波波哥和焙焙鸡·融合设定图V0.3.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body expression sprite of the EXACT same handmade humanoid plush cloth doll Beibei Ji from IMAGE 1: loving, welcoming 'beckoning everyone to sit closer' pose — body turned gently at a welcoming angle with one rounded warm-beige plush mitten hand raised warmly outward in a friendly inviting wave/beckon gesture. Preserve IDENTICAL V0.1 dark black side-parted chin-length plush bob hair curving neatly around her lifted round cheeks, delicate champagne-gold thin wire-frame near-round glasses with clear open lenses, happy smiling crescent-curved embroidered eyes, broad friendly embroidered smile with slim ivory upper-tooth band; IDENTICAL V0.2 single-color ICY POWDER BLUE fine vertical-ribbed half-high mock-neck cashmere sweater (clearly pale icy blue, NOT gray or mint, no hood/zipper/undershirt), charcoal-gray trousers, CREAM/OFF-WHITE rounded cloth shoes. Entire doll centered with comfortable margin. Completely flat solid evenly-lit matte chroma-green (#45D145) backdrop, ZERO cast floor shadow, ZERO green spill. Single character only, zero text."
+    }
+  ]
+}

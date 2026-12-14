@@ -1,0 +1,17 @@
+# OS & Python caches
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+*.pyo
+
+# Oversized master MP4 (>100MB GitHub limit — published intact in GitHub Releases v1.0.0!)
+# Online GitHub Pages automatically streams 02_动画短片/暖灯下的秘密来电_web_1080p.mp4 (1080p 30fps)
+02_动画短片/暖灯下的秘密来电_1080p.mp4
+
+# Intermediate raw renders, uncompressed WAV stems & smoke-test previews (reproducible via scripts)
+01_形象设计/_raw/
+02_动画短片/audio/
+02_动画短片/preview/
+02_动画短片/shots/_cast_boards/

@@ -1,0 +1,132 @@
+{
+  "batch_id": "batch1_heroes_and_key_visuals",
+  "project": "抱抱一家·绒绒暖灯企划",
+  "style_bible": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\00_设定与剧本\\角色视觉与设定铁律圣经.md",
+  "global_style_prefix": "Warm Tactile Plush Storybook illustration and miniature stop-motion plush photography hybrid, handcrafted textile world, rich authentic fabric textures (uneven looped terry-pile, smooth Chinese-red micro-velour, fluffy soft cuddly plush, fine-gauge cashmere knitwear), warm cozy storybook charm, ultra-clean high-resolution finish, zero text, zero labels, zero watermarks.",
+  "notes_for_coordinator": [
+    "All 7 single-character hero raw renders use flat uniform solid chroma backdrops (chroma green #45D145 for 6 characters; chroma violet-magenta #B042E8 EXCLUSIVELY for puffin to protect her turquoise/blue-green eye rings!) with ZERO cast floor shadows and ZERO colored bounce light on plush fur. art-designer will inspect every raw image, perform lossless alpha matting + edge despill to generate clean transparent sprites (sprites/<char>_hero.png), AND composite warm cream-paper storybook studio portraits (characters/<char>_hero.png).",
+    "kv_scale_lineup_raw intentionally has ZERO text so art-designer can inspect character accuracy and overlay razor-sharp Chinese serif labels and height-ratio guides in Python PIL with zero AI text garbling.",
+    "STRICT CANON GUARDRAILS: Wang Baobao has wide thick muzzle + horizontal black nose + broad hanging brick-red tongue; puffin has turquoise eye rings + gentle relaxed gaze (ZERO angry brows) + red/yellow/light-gray bulbous closed bill; Qian Huhu is vivid Chinese-red (NOT orange) with black 王 + two gold forehead dots + cream cheeks + two tiny white upper fangs + black-tipped red tail; Xiao Maodou has COMPACT plump cheeks/jaw (NEVER elongated goofy face!) + vertical oval black nose + closed black stitch mouth (NO tongue) + red cord with ONE clear transparent teardrop pendant; Xiao Xiaopa is tiny plump egg-shaped with BURNT-ORANGE/AMBER eye rings (NEVER turquoise!) + orange bill with two fine yellow nested inverted-U lines + wide dark charcoal-gray beak base + distinct narrow black neck line; Bobo Ge & Beibei Ji use V0.1 plush heads + V0.2 cashmere sweaters."
+  ],
+  "items": [
+    {
+      "id": "hero_wangbaobao",
+      "character": "wangbaobao",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\hero\\wangbaobao_hero_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\王抱抱\\王抱抱·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\王抱抱\\IMG_20250731_150927.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\王抱抱\\wx_camera_1574770893879.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body hero portrait of ONE single handmade plush toy character: Wang Baobao (王抱抱), a large, chunky, well-loved light warm tan/beige uneven shaggy looped terry-pile plush dog (NOT tight poodle curls, NOT bright golden yellow fur). Seated in a friendly slight three-quarter front view with a gentle sunny warm head tilt, relaxed soft front paws resting naturally forward showing simple black fabric paw tips, whole body and ears cleanly inside the frame with comfortable margin on all four sides. Broad substantial head with a VERY wide, thick, forward-protruding rounded-rectangular muzzle and plump cheeks (preserve the big broad snout from IMAGE 2 & IMAGE 3, never shrink the muzzle!); very large horizontally-oval matte black fabric nose; small widely-spaced dark oval flat fabric/embroidered eyes each with a single tiny catchlight LOW in the eye (never huge glossy glass eyes); long flat round-ended floppy ears hanging down beside cheeks to jawline; open black fabric mouth with a prominent broad, long, muted brick-red/salmon soft cloth tongue hanging straight down with a rounded tip (never a small pointy pink tongue, zero teeth). Plain plush body with no clothing, no collar, no glasses, no pendant. Completely flat, solid, evenly lit matte chroma-green (#45D145) studio backdrop placed far behind the toy, ZERO cast floor shadow, ZERO dark vignette, soft neutral-warm frontal studio light with delicate warm golden edge gleam and ZERO green bounce light or color spill onto the tan plush fur. Single character only, zero text, zero labels, zero props."
+    },
+    {
+      "id": "hero_puffin",
+      "character": "puffin",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\hero\\puffin_hero_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#B042E8",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\puffin\\puffin·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\puffin\\wx_camera_1577225484339.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\puffin\\IMG_20261104_201907.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body hero portrait of ONE single handmade plush toy character: puffin, an upright, plump, vertically elongated oval black-and-offwhite cuddly soft slightly-shaggy plush puffin mother (NOT a tiny-beaked penguin, NOT realistic bird feathers). Standing neatly in a friendly 45-degree three-quarter front-side view that clearly displays BOTH her iconic thick three-color bill AND her gentle bright eye, entire body from black crown to orange feet centered with comfortable margin on all sides. Rounded black crown and back, broad off-white/cream plush cheeks, black neck collar, large off-white oval belly with subtle center seam, TWO LONG flat black drooping plush wings hanging gracefully down to lower belly, short small black tail behind, bright orange soft fabric feet with THREE rounded stitched toe lobes each. Lateral glossy black pupil eyes with a vivid TURQUOISE / BLUE-GREEN iris ring in a small dark rim — CRITICAL: keep her eyes completely relaxed, warm, friendly, and gentle with ZERO angry eyebrows, ZERO fierce glare, ZERO eyelashes. HUGE deep bulbous rounded closed plush bill: massive bright RED rounded convex front half, vivid YELLOW vertical band behind the red, and LIGHT GRAY rear side panel with a broad lower section and an upward-pointing triangular tip entering the yellow band; natural closed horizontal stitched seam. No clothes, no apron, no bow, no jewelry. Completely flat, solid, evenly lit matte violet-magenta (#B042E8) studio backdrop placed far behind the toy (NOT green!), ZERO cast floor shadow, ZERO vignette, clean neutral-warm frontal studio lighting with ZERO purple bounce light or color spill onto the white plush fur. Single character only, zero text, zero labels, zero props."
+    },
+    {
+      "id": "hero_qianhuhu",
+      "character": "qianhuhu",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\hero\\qianhuhu_hero_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\钱虎虎·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\IMG_20221118_204649.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\钱虎虎\\IMG_20230919_205318.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body hero portrait of ONE single handmade plush toy character: Qian Huhu (钱虎虎), a vivid Chinese-RED smooth short micro-velour plush little tiger girl (NEVER orange tiger fur, NEVER shaggy terry). Seated cheerfully in a slight three-quarter front view, centered cleanly with comfortable margin on all sides. Very large broad wide-round red head with a short plump compact seated red body and stubby paws with cream-yellow paw tips and stitched toe lines (never long humanoid legs). Centered black embroidered Chinese character '王' (three horizontal bars and one vertical bar) on her forehead, TWO bright gold-yellow embroidered circular dots on upper forehead above eyes (NOT cheek blush), red round upright ears with gold satin inner ears and stitched gold-brown trim. Entire lower half of face is a very broad, chubby butter-yellow/cream-yellow cheek-and-chin field with a slightly protruding pale-yellow double-lobed muzzle, small glossy dark-brown rounded downward triangle nose, thin red vertical philtrum. Flat dark oval embroidered eyes with white lower/side crescent, single white catchlight, and tiny outer eyelash flick (never glossy glass spheres). Happy red embroidered open mouth with pink tongue tucked INSIDE mouth and TWO tiny crisp white upper fangs (never a hanging tongue). Short black tapered tiger stripes on forehead sides and limbs. Curving red plush tail with rounded BLACK TIP rising visibly behind her right side (clearly a tail, not an extra arm). Resting neatly beside her left paw is her signature soft red-rimmed gold satin round fabric medallion with decorative red traditional embroidered scrollwork pattern (clean ornamental pattern, NO garbled letters). No shoulder bag or necklace in this clean base hero portrait. Completely flat, solid, evenly lit matte chroma-green (#45D145) studio backdrop placed far behind the toy, ZERO cast floor shadow, ZERO vignette, clean neutral-warm frontal studio lighting with ZERO green spill onto the red or yellow plush. Single character only, zero text, zero labels."
+    },
+    {
+      "id": "hero_xiaomaodou",
+      "character": "xiaomaodou",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\hero\\xiaomaodou_hero_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·侧脸实拍参考2026-11-04.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\IMG_20240811_134227.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\wx_camera_1793326787988.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body hero portrait of ONE single handmade plush toy character: Xiao Maodou (小毛斗), a playful light warm tan/beige uneven matted terry-pile plush puppy brother (NOT bright orange, NOT tight regular poodle curls). Seated brightly in a charming slight three-quarter front pose with natural long-ish floppy front legs draping down to the seated plane with simple black fabric paw tips and his slim light-tan plush tail curving neatly behind (no black tip on tail), full silhouette centered cleanly with comfortable margin on all sides. CRITICAL HEAD/FACE GEOMETRY FROM REAL PHOTOS (IMAGE 2 & IMAGE 3): COMPACT, plump, full head-and-jaw contour — NEVER an elongated narrow goofy face or isolated round ball snout! Smooth gentle slope from forehead to nose bridge; thick double-lobed muzzle, plump full lower cheeks, and rounded jaw merge seamlessly into one solid soft-fabric form. Large VERTICALLY-oriented oval matte black fabric nose (clearly taller/vertical, distinct from dad's horizontal nose). CLOSED thin black stitched double-arc smile line tucked smoothly beneath the muzzle (ZERO protruding red tongue, ZERO teeth). Small widely-spaced dark oval fabric eyes with a tiny catchlight near the upper part (no enlarged white sclera, no droopy half-closed eyelids). Long flat round-ended floppy ears with smoother pale inner fabric. SIGNATURE PROP: a thin RED CORD around his neck carrying EXACTLY ONE clean transparent clear waterdrop-shaped teardrop pendant resting naturally at the center of his chest (pointed top, plump rounded bottom, subtle natural glass reflection showing tan fur behind it, ZERO inner beads, ZERO glowing magic light, ZERO second pendant). Completely flat, solid, evenly lit matte chroma-green (#45D145) studio backdrop placed far behind the toy, ZERO cast floor shadow, ZERO vignette, clean neutral-warm frontal studio lighting with ZERO green spill onto the tan plush fur. Single character only, zero text, zero labels."
+    },
+    {
+      "id": "hero_xiaoxiaopa",
+      "character": "xiaoxiaopa",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\hero\\xiaoxiaopa_hero_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\小小趴·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\IMG_20261104_201939.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\IMG_20261104_201944.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\合照\\wx_camera_1714860542979.jpg"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body hero portrait of ONE single handmade plush toy character: Xiao Xiaopa (小小趴), a tiny, compact, plump rounded egg/pear-shaped black-and-white soft fluffy plush baby puffin little sister (clearly rounder, chubbier, shorter, and fluffier than mother puffin, NEVER a scaled-down copy of mother!). Standing sweetly in a slight 30-degree three-quarter front view, centered cleanly with comfortable margin on all sides. Fluffy black crown and back, puffy soft white/off-white cheeks, a DISTINCT NARROW BLACK NECK COLLAR LINE cleanly separating the white cheeks from the fluffy white oval belly (never merge white face and white belly!), short soft flat black wings tucked close to sides, tiny black tail behind, tiny stubby rounded orange fabric feet with short blunt toe lobes. CRITICAL EYES: glossy round black pupils with a warm BURNT-ORANGE / AMBER / RUST iris ring (STRICTLY orange-brown/amber, NEVER turquoise or blue-green!), gentle sweet innocent gaze, zero eyebrows, zero eyelashes. CRITICAL BILL: closed deep rounded oval/wedge plush bill — front broad curved section is WARM ORANGE with TWO FINE YELLOW embroidered nested inverted-U curved pinstripe lines arcing down across the orange front; rear/base sides are broad DARK CHARCOAL-GRAY fabric with a tiny yellow corner accent at mouth base; natural closed horizontal seam (NEVER bright red front, NEVER wide yellow band, NEVER light-gray triangular side panel). No doctor coat, no stethoscope, no book in base portrait, no cloth manufacturer tag. Completely flat, solid, evenly lit matte chroma-green (#45D145) studio backdrop placed far behind the toy, ZERO cast floor shadow, ZERO vignette, clean neutral-warm frontal studio lighting with ZERO green bounce light or spill onto the fluffy white plush. Single character only, zero text, zero labels."
+    },
+    {
+      "id": "hero_boboge",
+      "character": "boboge",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\hero\\boboge_hero_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\波波哥·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\波波哥和焙焙鸡·融合设定图V0.3.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body hero portrait of ONE single handmade humanoid plush cloth doll character: Bobo Ge (波波哥), grandfather and father in the exact same handcrafted textile plush world as the animal toys (NEVER realistic human skin, NEVER anime style). Standing warmly in a gentle slight three-quarter front pose with rounded plush mitten hands relaxed naturally at his sides, whole doll from hair crown to cloth shoes centered cleanly with comfortable margin on all sides. Matte warm-beige short velour face, ears, and mitten hands (no separate fingers), small rounded fabric nose. EXACT V0.1 HEAD IDENTITY: black directional plush short hair side-parted and swept sideways across forehead with slightly fluffy crown, thick dark embroidered eyebrows, narrow dark-brown embroidered eyes, gentle slightly asymmetrical CLOSED-mouth stitched smile (ZERO visible teeth). EXACT V0.2 CASHMERE SWEATER OUTFIT: single seamless fine-gauge cashmere crewneck pullover sweater with medium cornflower-blue knitted torso, powder sky-blue long sleeves and slim ribbed crewneck collar trim, and distinctly DARK NAVY ribbed cuffs on both sleeves (NO zipper, NO jacket opening, NO pockets, NO logos); charcoal-gray soft fabric trousers and dark charcoal rounded plush cloth shoes. Completely flat, solid, evenly lit matte chroma-green (#45D145) studio backdrop placed far behind the doll, ZERO cast floor shadow, ZERO vignette, clean neutral-warm frontal studio lighting with ZERO green color spill onto his blue knitwear or beige face. Single character only, zero text, zero labels."
+    },
+    {
+      "id": "hero_beibeiji",
+      "character": "beibeiji",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\hero\\beibeiji_hero_raw.png",
+      "aspect_ratio": "1:1",
+      "chroma_bg": "#45D145",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\焙焙鸡·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\波波哥和焙焙鸡·融合设定图V0.3.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook style, isolated full-body hero portrait of ONE single handmade humanoid plush cloth doll character: Beibei Ji (焙焙鸡), grandmother and mother in the exact same handcrafted textile plush world as the animal toys (NEVER realistic human skin, NEVER anime style). Standing kindly in a gentle slight three-quarter front pose with soft rounded plush mitten hands relaxed warmly at her sides, whole doll from hair crown to cream cloth shoes centered cleanly with comfortable margin on all sides. Matte warm-beige short velour face and rounded mitten hands (no separate fingers), small rounded fabric nose. EXACT V0.1 HEAD IDENTITY: dark black side-parted chin-length short plush bob hair curving neatly around her rounded cheeks, delicate champagne-gold thin wire-frame near-round glasses with completely clear open lenses showing her eyes clearly, lifted soft round cheeks, warm smiling crescent-curved embroidered eyes (happy crinkled smiling eyes as in IMAGE 1), broad friendly stitched smile with a slim ivory embroidered upper-tooth band (no lipstick, no realistic teeth). EXACT V0.2 CASHMERE SWEATER OUTFIT: single-color very light ICY POWDER BLUE cashmere pullover sweater with delicate fine vertical rib knit texture all over, soft fitted half-high mock turtleneck, matching icy-blue knitted cuffs and hem (reads clearly as clean icy pale blue, NOT gray, NOT mint green; NO hood, NO zipper, NO undershirt); charcoal-gray soft fabric trousers and CREAM/OFF-WHITE rounded plush cloth shoes. Completely flat, solid, evenly lit matte chroma-green (#45D145) studio backdrop placed far behind the doll, ZERO cast floor shadow, ZERO vignette, clean neutral-warm frontal studio lighting with ZERO green color spill onto her icy-blue knitwear or cream shoes. Single character only, zero text, zero labels."
+    },
+    {
+      "id": "kv_family_portrait",
+      "character": "all_7_family",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\key_visual\\全家福主视觉_暖灯之下.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\合照\\IMG_20250904_002723.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\波波哥和焙焙鸡·融合设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\小小趴·角色设定图V0.1.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\puffin\\puffin·角色设定图V0.1.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook cinematic flagship 16:9 key visual poster: a heartwarming full-family stop-motion plush group portrait of EXACTLY SEVEN handcrafted plush family members huddled lovingly together on and in front of a cozy chunky cream-white knitted sofa and fluffy beige woven rug inside a warm storybook living room bathed in golden afternoon sunbeams through sheer curtains and the soft amber-honey glow of a tall cream-shaded standing floor lamp on the left, with tiny floating golden dust motes in the warm air. STRICTLY EXACTLY 7 CHARACTERS (zero duplicates, zero missing, authentic relative scale matching IMAGE 1 & IMAGE 2): BACK-CENTER ON SOFA: (1) Bobo Ge (left-center, tallest ~1.22x): humanoid plush grandfather with side-parted black short plush hair, thick brows, closed-mouth smile, wearing medium cornflower-blue torso + sky-blue sleeves + dark navy cuffs crewneck cashmere sweater, charcoal pants; (2) Beibei Ji (right-center beside him, ~1.12x, arm affectionately near Bobo Ge): humanoid plush grandmother with chin-length black plush bob, delicate champagne-gold thin round glasses, smiling crescent eyes and broad stitched smile, wearing icy powder-blue vertical-ribbed mock-neck cashmere sweater, charcoal pants, cream shoes. FRONT-LEFT & CENTER ON RUG/CUSHIONS: (3) Qian Huhu (front far-left, prominent ~0.92x, NEVER shrunk!): vivid Chinese-RED smooth short micro-velour plush tiger girl with huge round head, centered black '王', TWO gold-yellow forehead dots above eyes, wide butter-yellow chubby cheeks, embroidered eyes, two tiny white upper fangs, black-tipped red curving tail, soft gold-satin red-rimmed round medallion beside her; (4) puffin (front left-center beside Wang Baobao, upright ~0.68x): black-and-white soft plush mother puffin with TURQUOISE/BLUE-GREEN eye rings (gentle relaxed smile gaze, ZERO angry brows!), HUGE bulbous closed RED-front / YELLOW-band / LIGHT-GRAY-base three-color bill, long drooping black wings, orange 3-toed feet; (5) Wang Baobao (front center, chunky ~1.00x): large light-tan uneven shaggy terry-pile plush father dog with VERY wide thick muzzle, large horizontal black fabric nose, small dark eyes with low catchlights, floppy ears, broad long brick-red cloth tongue hanging out happily, one soft tan paw gently curving around little Xiao Xiaopa; (6) Xiao Xiaopa (snuggled warmly right beside Wang Baobao and puffin, tiniest ~0.44x, about 60% of puffin's size): tiny plump egg-shaped fluffy black-and-white baby puffin with BURNT-ORANGE/AMBER eye rings (distinct from mother's turquoise!), WARM ORANGE bill with two fine yellow curved pinstripe arcs + wide DARK CHARCOAL-GRAY base, distinct narrow black neck line separating white cheeks and white belly, tiny orange feet; (7) Xiao Maodou (front right beside Wang Baobao, ~0.82x): light-tan uneven terry-pile plush puppy brother with COMPACT plump full cheeks and jaw (NOT elongated face!), large VERTICAL oval black fabric nose, closed thin black double-arc smile line (NO tongue!), floppy ears, thin RED CORD around his neck holding ONE clearly visible clean transparent clear waterdrop pendant on his chest (no glow, no second pendant). Rich miniature tactile fabric textures, cozy cinematic golden lighting, harmonious storybook color palette (#FDF6EA, #F4B860, #6B4A35, #B9D7EA), ZERO text, ZERO titles, ZERO watermarks."
+    },
+    {
+      "id": "kv_scale_lineup_raw",
+      "character": "all_7_scale_chart",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\_raw\\key_visual\\家族身高与比例对照图_raw.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\合照\\IMG_20250904_002723.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\合照\\wx_camera_1714860542979.jpg",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\波波哥和焙焙鸡\\波波哥和焙焙鸡·融合设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小毛斗\\小毛斗·角色设定图V0.3.png",
+        "d:\\我的坚果云\\抱枕一家\\原始素材和设定\\小小趴\\小小趴·角色设定图V0.1.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook studio character lineup height-and-scale comparison chart on a clean, uniform, softly lit warm ivory-cream paper background (#FDF6EA) with subtle soft contact shadows under each toy along ONE perfectly straight horizontal ground baseline across the lower third, generous clean empty ivory space above and below for editorial typography (STRICTLY ZERO TEXT, ZERO LETTERS, ZERO NUMBERS, ZERO LINES drawn in the image!). EXACTLY SEVEN handmade plush family characters neatly spaced side-by-side in a single straight row from left to right in exact descending relative height order: (1, far left, tallest 1.22x) Bobo Ge standing: humanoid plush doll, black side-parted short hair, thick brows, closed-mouth smile, cornflower-blue torso + sky-blue sleeves + dark navy cuffs crewneck cashmere sweater, charcoal pants, dark shoes; (2, 1.12x) Beibei Ji standing: humanoid plush doll slightly shorter than Bobo Ge, black chin-length plush bob, thin champagne-gold round glasses, smiling crescent eyes and broad tooth-band smile, icy powder-blue fine vertical-ribbed mock-neck cashmere sweater, charcoal pants, cream shoes; (3, 1.00x) Wang Baobao sitting chunky and broad: large light-tan uneven shaggy terry-pile plush dog, very wide thick muzzle, horizontal black nose, small dark eyes, long floppy ears, broad long hanging brick-red cloth tongue, black paw tips; (4, 0.92x) Qian Huhu sitting prominent: vivid Chinese-RED smooth short micro-velour plush tiger with huge wide round red head, centered black '王', two gold forehead dots, broad butter-yellow chubby cheeks, embroidered eyes, two tiny white fangs, black-tipped red tail, soft gold-satin red-rimmed medallion beside paw; (5, 0.82x) Xiao Maodou sitting slightly smaller than dad: light-tan uneven terry-pile plush puppy with COMPACT plump full cheeks and jaw (NOT long goofy snout!), vertical oval black nose, closed thin black smile line (NO tongue!), dangling front legs with black paw tips, slim tan tail, thin red cord with ONE clean transparent clear waterdrop pendant on chest; (6, 0.68x) puffin standing upright: vertically elongated black-and-white soft plush mother puffin with TURQUOISE/BLUE-GREEN eye rings (gentle relaxed eyes, ZERO angry brows), HUGE bulbous RED/YELLOW/LIGHT-GRAY three-color closed bill, long drooping black wings, orange 3-toed feet; (7, far right, tiniest 0.44x, about 60% height of puffin) Xiao Xiaopa standing tiny and plump egg-shaped: fluffy black-and-white baby puffin with BURNT-ORANGE/AMBER eye rings, WARM ORANGE bill with two fine yellow curved pinstripe arcs + wide DARK CHARCOAL-GRAY base, narrow black neck line between white cheeks and white belly, tiny tucked black wings, tiny orange feet. Every character front-facing or gentle 3/4 view, even studio storybook warm lighting, ultra-faithful plush textures, ZERO text, ZERO labels, ZERO extra characters."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "batch": "film_shots_3A_S02_to_S08",
+  "items": [
+    {
+      "id": "S02",
+      "title": "钱虎银行·洋气行长开张",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S02.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S02_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Medium close-up shot matching the EXACT plush character in the reference image. Qian Huhu (钱虎虎) — vivid Chinese-RED smooth short micro-velour plush little tiger girl (NEVER orange fur), huge broad round head, centered black embroidered '王' on forehead, TWO gold-yellow circular embroidered dots on upper forehead above eyes (NOT cheek blush), gold satin inner ears, broad chubby butter-yellow lower cheeks, flat dark oval embroidered eyes with tiny outer lash flick, happy open embroidered smile showing pink tongue INSIDE mouth and TWO tiny white upper fangs, curving red plush tail with black rounded tip — proudly wears her yellow tiger-face shoulder bag and thin gold chain pendant, sitting center-right behind a miniature walnut wood counter draped in soft red velvet. Her soft red-rimmed gold satin round fabric medallion rests beside her paw (pure decorative swirl pattern, zero garbled text), alongside a tiny brass abacus, small wooden treasure box, and round wooden paw stamp. Warm glowing living room floor lamp in soft bokeh background. ZERO text or signage.",
+      "guardrails": "严格对照拼板参考：中国红短绒非橙色；额头黑王字+两颗黄额点；两颗小虎牙舌在口内；红黑尖尾；金色红边软圆牌无乱码字。"
+    },
+    {
+      "id": "S03",
+      "title": "调皮小毛斗喊妹姑存古怪宝贝",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S03.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S03_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Two-shot medium frame at the miniature red-velvet walnut counter, strictly matching the TWO plush characters and their relative sizes in the cast reference image. On the LEFT, Xiao Maodou (小毛斗) — light warm tan uneven terry-pile plush puppy with a COMPACT, plump, full head and thick rounded lower jaw (CRITICAL: NEVER an elongated narrow goofy snout!), large VERTICALLY-oriented oval black matte fabric nose, CLOSED thin black stitched double-arc smile (NO tongue), small widely-spaced dark oval fabric eyes, long flat floppy ears, thin red cord around his neck carrying EXACTLY ONE clean transparent clear waterdrop pendant resting naturally on his chest (zero glow) — tilts his head playfully and reaches forward with his black-tipped plush paw to push a shiny big golden button and a small curled piece of dried tangerine peel onto the red velvet desk. On the RIGHT, Qian Huhu (钱虎虎) — vivid Chinese-red short velour plush tiger girl with huge round head, black '王', two yellow forehead dots, chubby butter-yellow cheeks, embroidered eyes, two tiny white fangs, gold satin medallion nearby — leans slightly forward looking down curiously and amused (happy, NOT annoyed). Warm golden afternoon lamp light, ZERO text.",
+      "guardrails": "左小毛斗紧凑饱满圆脸绝不拉长、偏竖黑鼻、闭嘴无舌、胸前仅一枚透明水滴无发光；右钱虎虎好奇好笑不生气。"
+    },
+    {
+      "id": "S04",
+      "title": "稍微有点虎的轻拍与委屈哭唧唧",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S04.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S04_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Dynamic comedic medium two-shot on the cozy cream living room rug, strictly matching the TWO plush characters and expressions in the cast reference image. On the RIGHT, Qian Huhu (钱虎虎) — vivid Chinese-red short velour plush tiger girl with large round head, black '王', two yellow forehead dots, chubby butter-yellow cheeks, flat embroidered eyes (cute spirited expression, ZERO harsh thick angry eyebrows!), two tiny white fangs, wearing her yellow tiger-face shoulder bag — leans briskly forward with one plump cream-yellow plush paw raised up playfully in a cute lighthearted reprimanding pat gesture. On the LEFT, Xiao Maodou (小毛斗) — light warm tan uneven terry-pile plush puppy keeping his COMPACT plump rounded head and cheeks (never elongated), large vertical black fabric nose, closed thin stitched mouth (no tongue), thin red cord with ONE clean transparent clear waterdrop pendant resting on his chest — hunches dramatically with both black-tipped paws tucked shyly together and his long floppy ears drooping low beside his cheeks in an adorable exaggerated pouty sulk. Playful affectionate comedy, warm amber lamp glow, ZERO text.",
+      "guardrails": "右钱虎虎可爱有点虎绝无狰狞怒眉；左小毛斗紧凑圆脸委屈拢爪、闭嘴无舌、胸前唯一透明水滴完好。"
+    },
+    {
+      "id": "S05",
+      "title": "传家宝搬靠山名场面（核心关键镜）",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S05.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S05_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Expressive close-up stop-motion shot strictly matching Xiao Maodou in the reference image. Center-left, Xiao Maodou (小毛斗) — light warm tan uneven terry-pile plush puppy with a COMPACT, plump, full head and rounded lower jaw (CRITICAL: NEVER elongated narrow snout!), large VERTICALLY-oriented oval black matte fabric nose, CLOSED thin black stitched double-arc smile (NO tongue), small dark oval fabric eyes glancing slyly sideways toward frame right as if peeking to see his family's reaction, long flat floppy ears — sits earnestly on the soft cream living room rug. With his right black-tipped plush paw, he seriously lifts his ONE clean transparent clear waterdrop-shaped pendant up next to his right cheek/ear pretending it is a telephone, while gesturing emphatically with his left paw. ABSOLUTE CRITICAL PROP CHECK: the thin red cord stretches smoothly from around his neck up to that SINGLE transparent clear waterdrop in his paw, leaving his plush chest COMPLETELY EMPTY with ZERO second pendant! The clear pendant has ONLY quiet ordinary glass-like reflection — ZERO glow, ZERO magic sparkles, ZERO light beams, ZERO phone icons! Soft warm honey floor-lamp bokeh background, ZERO text.",
+      "guardrails": "全片最高红线镜：1) 举起水滴时红绳牵向爪中，胸前绝对空白无第二枚水滴！2) 水滴绝不发光无特效！3) 小毛斗脸型紧凑饱满闭嘴不吐舌！"
+    },
+    {
+      "id": "S06",
+      "title": "爷爷奶奶与妹姑的温柔默契接戏",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S06.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S06_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Warm cozy medium three-shot on the ivory knit living room sofa, strictly matching the THREE plush characters and relative sizes in the cast reference image. Seated side-by-side in the center: on the left, handmade humanoid plush doll Bobo Ge (波波哥, NEVER realistic human) with side-parted black short plush hair, thick dark embroidered eyebrows, narrow brown embroidered eyes, gentle slightly asymmetrical CLOSED-mouth stitched smile (ZERO teeth), wearing his seamless fine-gauge cashmere crewneck pullover (medium cornflower-blue torso, powder sky-blue long sleeves and crewneck, DARK NAVY ribbed cuffs; no zipper) and charcoal trousers, tilting his head with amused mock-seriousness as he plays along; beside him on the right, handmade humanoid plush doll Beibei Ji (焙焙鸡, slightly shorter) with chin-length black bob plush hair, delicate champagne-gold thin round wire glasses with clear open lenses, lifted round cheeks, warm smiling crescent embroidered eyes and friendly stitched tooth-band smile, wearing her single-color ICY POWDER BLUE fine vertical-rib half-high mock turtleneck cashmere sweater (NOT gray, NOT mint green, no hood) and charcoal trousers, resting her rounded beige plush hand fondly near his arm. In the soft foreground lower-right, vivid Chinese-red big-headed plush tiger Qian Huhu turns slightly (showing her black '王', yellow forehead dots, chubby butter-yellow cheek and red black-tipped tail) chiming in eagerly. Warm sunlit lamp glow, ZERO text.",
+      "guardrails": "波波哥V0.1浓眉闭嘴笑+V0.2中蓝浅蓝藏蓝袖口羊绒衫；焙焙鸡V0.1黑短发细金框眼镜弯眼露齿笑+V0.2冰蓝半高领羊绒衫；全员毛绒布偶质感非真人。"
+    },
+    {
+      "id": "S07",
+      "title": "小太阳王抱抱热心出场大包大揽",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S07.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S07_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Bright sunny medium three-shot on the cozy cream living room rug, strictly matching the THREE plush characters and exact relative sizes in the cast reference image. In the CENTER, Wang Baobao (王抱抱) — large chunky light warm tan uneven terry-pile plush dog with a VERY wide thick forward-protruding rounded-rectangular muzzle, HUGE horizontally-oval black matte fabric nose, small widely-spaced dark oval fabric eyes with low catchlights, long flat rounded floppy ears, open black mouth with a prominent broad long brick-red cloth tongue hanging straight down — beams like a warm little sun, affectionately resting one big black-tipped plush paw beside Xiao Maodou on the LEFT (smaller compact-faced closed-mouth light-tan terry puppy with vertical black nose and ONE clear waterdrop pendant on red cord resting back on his chest, zero glow) and his other big soft paw beside Qian Huhu on the RIGHT (vivid Chinese-red short velour big-headed plush tiger girl with black '王', two yellow forehead dots, chubby butter-yellow cheeks, two tiny white fangs, cheering brightly). Clear unmistakable dad-vs-son dog features (horizontal nose + red tongue vs vertical nose + closed smile + red-cord pendant), golden sunlit warmth, ZERO text.",
+      "guardrails": "王抱抱横大黑鼻+宽厚大口鼻+宽长红舌；小毛斗竖大黑鼻+闭嘴紧凑脸+红绳唯一水滴在胸前；钱虎虎红短绒大圆头奶黄胖颊。"
+    },
+    {
+      "id": "S08",
+      "title": "puffin 干脆利落一句问住",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S08.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S08_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Crisp expressive three-quarter medium close-up strictly matching mother puffin in the reference image, standing on the soft cream living room rug beside the sofa edge. puffin is an upright vertically-elongated black-and-offwhite cuddly soft plush puffin with rounded black crown and back, broad off-white cheeks, black neck collar, off-white oval belly, TWO LONG flat black drooping plush wings, bright orange soft fabric feet with three rounded stitched toe lobes, HUGE deep bulbous rounded closed three-color plush bill (massive bright RED rounded convex front half, vivid YELLOW vertical band, LIGHT GRAY rear side panel with an upward-pointing triangle entering the yellow band, closed horizontal seam), and lateral glossy black pupil eyes with a distinct TURQUOISE / BLUE-GREEN iris ring. She leans slightly forward in three-quarter profile, raising one long flat black plush wing briskly in an assertive yet warm questioning gesture. ABSOLUTE CRITICAL EYE CHECK: her turquoise-ringed eyes MUST look relaxed, clear, bright, and gentle — ZERO angry eyebrows, ZERO fierce glare, ZERO frown, ZERO clothes or apron! Warm golden lamp bokeh, ZERO text.",
+      "guardrails": "puffin蓝绿眼圈、红黄浅灰三色巨嘴、长黑翅、橙三瓣脚；侧脸目光绝对柔和放松，严禁加粗怒眉或凶狠眼神！"
+    }
+  ]
+}

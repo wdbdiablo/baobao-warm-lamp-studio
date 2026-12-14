@@ -1,0 +1,509 @@
+{
+  "project": "抱抱一家·绒绒暖灯企划",
+  "art_style": "温润手绘绘本×手作毛绒定格 (Warm Tactile Plush Storybook)",
+  "generated_at": "2026-12-14 07:51:10",
+  "base_dir": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计",
+  "characters": {
+    "wangbaobao": {
+      "id": "wangbaobao",
+      "name": "王抱抱",
+      "role": "爸爸 / 丈夫 / 钱虎虎的哥哥 / 儿子",
+      "scale_ratio": 1.0,
+      "fabric": "浅棕/米驼色不规则毛巾绒",
+      "hero_portrait": {
+        "relative_path": "characters/wangbaobao_hero.png",
+        "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\wangbaobao_hero.png",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "bytes": 1607669
+      },
+      "sprites": {
+        "hero": {
+          "expression": "hero",
+          "game_alias": "default",
+          "label": "主立绘·小太阳标准坐姿",
+          "relative_path": "sprites/wangbaobao_hero.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\wangbaobao_hero.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 1024860
+        },
+        "happy": {
+          "expression": "happy",
+          "game_alias": "happy",
+          "label": "小太阳热情抬爪迎接",
+          "relative_path": "sprites/wangbaobao_happy.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\wangbaobao_happy.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 1026522
+        },
+        "sheepish": {
+          "expression": "sheepish",
+          "game_alias": "shy",
+          "label": "心虚停半拍微低歪头",
+          "relative_path": "sprites/wangbaobao_sheepish.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\wangbaobao_sheepish.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 873836
+        }
+      }
+    },
+    "puffin": {
+      "id": "puffin",
+      "name": "puffin",
+      "role": "妈妈 / 妻子 / 钱虎虎的嫂子",
+      "scale_ratio": 0.68,
+      "fabric": "黑白竖长松软毛绒·蓝绿眼圈·三色大嘴",
+      "hero_portrait": {
+        "relative_path": "characters/puffin_hero.png",
+        "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\puffin_hero.png",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "bytes": 1389491
+      },
+      "sprites": {
+        "hero": {
+          "expression": "hero",
+          "game_alias": "default",
+          "label": "主立绘·神气温和立姿",
+          "relative_path": "sprites/puffin_hero.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\puffin_hero.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 742914
+        },
+        "sassy": {
+          "expression": "sassy",
+          "game_alias": "crisp",
+          "label": "干脆有点泼辣抬翅（无怒眉）",
+          "relative_path": "sprites/puffin_sassy.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\puffin_sassy.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 769280
+        },
+        "warm": {
+          "expression": "warm",
+          "game_alias": "gentle",
+          "label": "温柔笑迎轻歪头展翅",
+          "relative_path": "sprites/puffin_warm.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\puffin_warm.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 705109
+        }
+      }
+    },
+    "qianhuhu": {
+      "id": "qianhuhu",
+      "name": "钱虎虎",
+      "role": "妹妹 / 姑姑（小毛斗称妹姑） / 钱虎银行小掌柜",
+      "scale_ratio": 0.92,
+      "fabric": "中国红细密短绒·奶黄胖颊·金色缎面",
+      "hero_portrait": {
+        "relative_path": "characters/qianhuhu_hero.png",
+        "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\qianhuhu_hero.png",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "bytes": 1457306
+      },
+      "sprites": {
+        "hero": {
+          "expression": "hero",
+          "game_alias": "default",
+          "label": "主立绘·红短绒与金缎圆牌",
+          "relative_path": "sprites/qianhuhu_hero.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\qianhuhu_hero.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 990540
+        },
+        "stylish": {
+          "expression": "stylish",
+          "game_alias": "proud",
+          "label": "爱漂亮洋气得意（黄虎脸小挎包+金链）",
+          "relative_path": "sprites/qianhuhu_stylish.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\qianhuhu_stylish.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 914862
+        },
+        "banker": {
+          "expression": "banker",
+          "game_alias": "banker",
+          "label": "小财迷双爪抱紧金圆牌记账",
+          "relative_path": "sprites/qianhuhu_banker.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\qianhuhu_banker.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 963608
+        },
+        "fierce_cute": {
+          "expression": "fierce_cute",
+          "game_alias": "tiger",
+          "label": "稍微有点虎俏皮抬爪（无粗怒眉）",
+          "relative_path": "sprites/qianhuhu_fierce_cute.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\qianhuhu_fierce_cute.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 834942
+        }
+      }
+    },
+    "xiaomaodou": {
+      "id": "xiaomaodou",
+      "name": "小毛斗",
+      "role": "哥哥 / 钱虎虎好朋友 / 传家宝守护者",
+      "scale_ratio": 0.82,
+      "fabric": "浅棕毛巾绒·紧凑圆颊·红绳唯一透明水滴",
+      "hero_portrait": {
+        "relative_path": "characters/xiaomaodou_hero.png",
+        "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\xiaomaodou_hero.png",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "bytes": 1445736
+      },
+      "sprites": {
+        "hero": {
+          "expression": "hero",
+          "game_alias": "default",
+          "label": "主立绘·端坐与胸前红绳透明水滴",
+          "relative_path": "sprites/xiaomaodou_hero.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\xiaomaodou_hero.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 825829
+        },
+        "mischievous": {
+          "expression": "mischievous",
+          "game_alias": "mischief",
+          "label": "调皮招惹伸爪试探",
+          "relative_path": "sprites/xiaomaodou_mischievous.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\xiaomaodou_mischievous.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 825251
+        },
+        "aggrieved": {
+          "expression": "aggrieved",
+          "game_alias": "cry",
+          "label": "委屈哭唧唧低头拢爪",
+          "relative_path": "sprites/xiaomaodou_aggrieved.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\xiaomaodou_aggrieved.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 827591
+        },
+        "calling": {
+          "expression": "calling",
+          "game_alias": "heirloom",
+          "label": "举起唯一红绳水滴搬靠山（胸前无第二件、零发光）",
+          "relative_path": "sprites/xiaomaodou_calling.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\xiaomaodou_calling.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 870396
+        }
+      }
+    },
+    "xiaoxiaopa": {
+      "id": "xiaoxiaopa",
+      "name": "小小趴",
+      "role": "乖巧妹妹 / 喜欢中医想做中医",
+      "scale_ratio": 0.44,
+      "fabric": "小巧蛋形黑白软绒·橙褐眼圈·橙灰黄线嘴·窄黑颈线",
+      "hero_portrait": {
+        "relative_path": "characters/xiaoxiaopa_hero.png",
+        "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\xiaoxiaopa_hero.png",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "bytes": 1395790
+      },
+      "sprites": {
+        "hero": {
+          "expression": "hero",
+          "game_alias": "default",
+          "label": "主立绘·圆润乖巧立姿",
+          "relative_path": "sprites/xiaoxiaopa_hero.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\xiaoxiaopa_hero.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 791544
+        },
+        "listening": {
+          "expression": "listening",
+          "game_alias": "curious",
+          "label": "乖乖歪头好奇倾听",
+          "relative_path": "sprites/xiaoxiaopa_listening.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\xiaoxiaopa_listening.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 749385
+        },
+        "reading": {
+          "expression": "reading",
+          "game_alias": "study",
+          "label": "捧素雅草本手账本认真学中医（无白大褂）",
+          "relative_path": "sprites/xiaoxiaopa_reading.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\xiaoxiaopa_reading.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 771604
+        },
+        "warm": {
+          "expression": "warm",
+          "game_alias": "warm",
+          "label": "安静陪伴微展小黑翅",
+          "relative_path": "sprites/xiaoxiaopa_warm.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\xiaoxiaopa_warm.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 807507
+        }
+      }
+    },
+    "boboge": {
+      "id": "boboge",
+      "name": "波波哥",
+      "role": "爸爸 / 爷爷 / 焙焙鸡的丈夫",
+      "scale_ratio": 1.22,
+      "fabric": "手作人形毛绒布偶·V0.1外形+V0.2拼色蓝羊绒衫",
+      "hero_portrait": {
+        "relative_path": "characters/boboge_hero.png",
+        "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\boboge_hero.png",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "bytes": 1289307
+      },
+      "sprites": {
+        "hero": {
+          "expression": "hero",
+          "game_alias": "default",
+          "label": "主立绘·偏分黑发闭嘴抿笑+中浅蓝藏蓝袖口羊绒衫",
+          "relative_path": "sprites/boboge_hero.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\boboge_hero.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 531354
+        },
+        "listening": {
+          "expression": "listening",
+          "game_alias": "curious",
+          "label": "一本正经含笑托腮倾听接戏",
+          "relative_path": "sprites/boboge_listening.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\boboge_listening.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 498710
+        }
+      }
+    },
+    "beibeiji": {
+      "id": "beibeiji",
+      "name": "焙焙鸡",
+      "role": "妈妈 / 奶奶 / 波波哥的太太 / 传家宝赠送者",
+      "scale_ratio": 1.12,
+      "fabric": "手作人形毛绒布偶·V0.1外形细金框眼镜+V0.2冰蓝竖罗纹羊绒衫",
+      "hero_portrait": {
+        "relative_path": "characters/beibeiji_hero.png",
+        "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\characters\\beibeiji_hero.png",
+        "width": 1024,
+        "height": 1024,
+        "mode": "RGB",
+        "bytes": 1286178
+      },
+      "sprites": {
+        "hero": {
+          "expression": "hero",
+          "game_alias": "default",
+          "label": "主立绘·细金框眼镜弯眼露齿笑+冰蓝半高领羊绒衫",
+          "relative_path": "sprites/beibeiji_hero.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\beibeiji_hero.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 535067
+        },
+        "beckoning": {
+          "expression": "beckoning",
+          "game_alias": "beckoning",
+          "label": "贴心让位温柔招手",
+          "relative_path": "sprites/beibeiji_beckoning.png",
+          "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\sprites\\beibeiji_beckoning.png",
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA",
+          "bytes": 522333
+        }
+      }
+    }
+  },
+  "key_visuals": {
+    "family_portrait": {
+      "id": "family_portrait",
+      "title": "16:9 暖灯之下全家福主视觉海报（7位全员齐聚）",
+      "consumers": [
+        "hub-curator",
+        "film-director",
+        "artbook"
+      ],
+      "relative_path": "key_visual/全家福主视觉_暖灯之下.png",
+      "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\key_visual\\全家福主视觉_暖灯之下.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGB",
+      "bytes": 1657985
+    },
+    "scale_chart": {
+      "id": "scale_chart",
+      "title": "16:9 全员身高与相对体量比例对照图（1.22×→0.44×零乱码中宋排版）",
+      "consumers": [
+        "hub-curator",
+        "film-director",
+        "game-builder"
+      ],
+      "relative_path": "key_visual/家族身高与比例对照图.png",
+      "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\key_visual\\家族身高与比例对照图.png",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "bytes": 2601440
+    }
+  },
+  "scenes": {
+    "living": {
+      "id": "living",
+      "title": "暖灯客厅与柔软地毯大厅",
+      "usage": "客厅主大厅与五角落入口底图",
+      "relative_path": "scenes/scene_living_room.png",
+      "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_living_room.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGB",
+      "bytes": 1431794
+    },
+    "bank": {
+      "id": "bank",
+      "title": "钱虎银行迷你柜台",
+      "usage": "玩法一《钱虎银行·今日营业》场景底图",
+      "relative_path": "scenes/scene_qianhu_bank.png",
+      "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_qianhu_bank.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGB",
+      "bytes": 1330418
+    },
+    "herbal": {
+      "id": "herbal",
+      "title": "小小趴的本草小书桌",
+      "usage": "玩法二《小小趴·百草寻香》场景底图",
+      "relative_path": "scenes/scene_herbal_desk.png",
+      "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_herbal_desk.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGB",
+      "bytes": 1498240
+    },
+    "photo": {
+      "id": "photo",
+      "title": "暖灯照相馆·全家坐近一点",
+      "usage": "自由摆拍与PNG全家福导出场景底图",
+      "relative_path": "scenes/scene_photo_studio.png",
+      "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_photo_studio.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGB",
+      "bytes": 1511054
+    },
+    "stars": {
+      "id": "stars",
+      "title": "云端星光·老外公的温柔夜空",
+      "usage": "《云端星光信笺》与第四幕星空意境底图",
+      "relative_path": "scenes/scene_starry_clouds.png",
+      "absolute_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_starry_clouds.png",
+      "width": 1344,
+      "height": 756,
+      "mode": "RGB",
+      "bytes": 1576198
+    }
+  },
+  "game_registry_helper": {
+    "REAL_SPRITE_MAP": {
+      "wangbaobao:hero": "assets/sprites/wangbaobao_hero.png",
+      "wangbaobao:default": "assets/sprites/wangbaobao_hero.png",
+      "wangbaobao:happy": "assets/sprites/wangbaobao_happy.png",
+      "wangbaobao:sheepish": "assets/sprites/wangbaobao_sheepish.png",
+      "wangbaobao:shy": "assets/sprites/wangbaobao_sheepish.png",
+      "puffin:hero": "assets/sprites/puffin_hero.png",
+      "puffin:default": "assets/sprites/puffin_hero.png",
+      "puffin:sassy": "assets/sprites/puffin_sassy.png",
+      "puffin:crisp": "assets/sprites/puffin_sassy.png",
+      "puffin:warm": "assets/sprites/puffin_warm.png",
+      "puffin:gentle": "assets/sprites/puffin_warm.png",
+      "qianhuhu:hero": "assets/sprites/qianhuhu_hero.png",
+      "qianhuhu:default": "assets/sprites/qianhuhu_hero.png",
+      "qianhuhu:stylish": "assets/sprites/qianhuhu_stylish.png",
+      "qianhuhu:proud": "assets/sprites/qianhuhu_stylish.png",
+      "qianhuhu:banker": "assets/sprites/qianhuhu_banker.png",
+      "qianhuhu:fierce_cute": "assets/sprites/qianhuhu_fierce_cute.png",
+      "qianhuhu:tiger": "assets/sprites/qianhuhu_fierce_cute.png",
+      "xiaomaodou:hero": "assets/sprites/xiaomaodou_hero.png",
+      "xiaomaodou:default": "assets/sprites/xiaomaodou_hero.png",
+      "xiaomaodou:mischievous": "assets/sprites/xiaomaodou_mischievous.png",
+      "xiaomaodou:mischief": "assets/sprites/xiaomaodou_mischievous.png",
+      "xiaomaodou:aggrieved": "assets/sprites/xiaomaodou_aggrieved.png",
+      "xiaomaodou:cry": "assets/sprites/xiaomaodou_aggrieved.png",
+      "xiaomaodou:calling": "assets/sprites/xiaomaodou_calling.png",
+      "xiaomaodou:heirloom": "assets/sprites/xiaomaodou_calling.png",
+      "xiaoxiaopa:hero": "assets/sprites/xiaoxiaopa_hero.png",
+      "xiaoxiaopa:default": "assets/sprites/xiaoxiaopa_hero.png",
+      "xiaoxiaopa:listening": "assets/sprites/xiaoxiaopa_listening.png",
+      "xiaoxiaopa:curious": "assets/sprites/xiaoxiaopa_listening.png",
+      "xiaoxiaopa:reading": "assets/sprites/xiaoxiaopa_reading.png",
+      "xiaoxiaopa:study": "assets/sprites/xiaoxiaopa_reading.png",
+      "xiaoxiaopa:warm": "assets/sprites/xiaoxiaopa_warm.png",
+      "boboge:hero": "assets/sprites/boboge_hero.png",
+      "boboge:default": "assets/sprites/boboge_hero.png",
+      "boboge:listening": "assets/sprites/boboge_listening.png",
+      "boboge:curious": "assets/sprites/boboge_listening.png",
+      "beibeiji:hero": "assets/sprites/beibeiji_hero.png",
+      "beibeiji:default": "assets/sprites/beibeiji_hero.png",
+      "beibeiji:beckoning": "assets/sprites/beibeiji_beckoning.png"
+    },
+    "REAL_SCENE_MAP": {
+      "living": "assets/scenes/scene_living_room.png",
+      "bank": "assets/scenes/scene_qianhu_bank.png",
+      "herbal": "assets/scenes/scene_herbal_desk.png",
+      "photo": "assets/scenes/scene_photo_studio.png",
+      "stars": "assets/scenes/scene_starry_clouds.png"
+    }
+  }
+}

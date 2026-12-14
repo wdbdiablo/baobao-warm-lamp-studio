@@ -1,0 +1,47 @@
+{
+  "batch_id": "batch2a_five_game_scenes",
+  "project": "抱抱一家·绒绒暖灯企划",
+  "style_bible": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\00_设定与剧本\\角色视觉与设定铁律圣经.md",
+  "global_style_prefix": "Warm Tactile Plush Storybook illustration and miniature stop-motion diorama photography hybrid, handcrafted cozy textile and warm walnut wood miniature world, cinematic soft golden lighting, storybook picture-book warmth and gentle depth of field, strictly ZERO characters, ZERO plush toys, ZERO humans, ZERO text, ZERO letters, ZERO numbers, ZERO watermarks.",
+  "notes_for_coordinator": [
+    "All 5 images are 16:9 pure EMPTY storybook diorama backgrounds for the interactive game 《抱抱一家：暖灯假日》. STRICTLY ZERO characters/animals/dolls in any scene (transparent sprites will be overlaid dynamically in-game!).",
+    "STRICTLY ZERO readable text, ZERO garbled English/Chinese signs, ZERO watermarks in any scene."
+  ],
+  "items": [
+    {
+      "id": "scene_living_room",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_living_room.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [],
+      "prompt": "Warm Tactile Plush Storybook miniature stop-motion living room interior background, 16:9 wide establishing shot, completely EMPTY room with ZERO toys, ZERO animals, ZERO characters, ZERO people. Late golden afternoon sunbeams streaming softly through sheer ivory linen curtains at a warm walnut-framed window on the right; a tall elegant cream-cloth-shaded standing floor lamp on the left glowing with rich amber-honey warmth (#F4B860) and tiny floating golden dust motes in the cozy air. Mid-ground features a plush chunky cream-white knitted fabric sofa dressed with soft butter-yellow, warm camel, and pale sky-blue throw pillows and a folded knit blanket; a round low warm-walnut wooden coffee table to one side holding a miniature ivory ceramic teapot and a small woven fruit basket; distant cream plaster wall decorated with two minimalist warm-toned abstract pastel framed art pieces (pure geometric soft shapes, ZERO text). Wide, uncluttered, welcoming fluffy beige woven rug across the entire lower-center foreground leaving generous open space for characters to stand and sit. Ultra-tactile knit, linen, wood, and plush textures, cozy storybook depth of field, strictly ZERO text, ZERO letters, ZERO characters."
+    },
+    {
+      "id": "scene_qianhu_bank",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_qianhu_bank.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [],
+      "prompt": "Warm Tactile Plush Storybook miniature stop-motion diorama scene of a charming cozy home 'Mini Family Bank Counter' set up in a sunny corner of a warm living room, 16:9 wide framing, strictly EMPTY with ZERO toys, ZERO tigers, ZERO characters, ZERO people. In the center stands a cute miniature low walnut-wood counter draped neatly with a rich crimson-red velvet runner cloth with stitched gold trim; arranged neatly toward the left and right edges of the countertop (leaving the center clear for a character behind the counter and visiting characters in front!) are a polished miniature wooden treasure ledger box, a tiny vintage brass abacus, a plump round rosewood stamp with a small vermilion red ink pad box, a shallow cream velvet tray holding cute golden cloth buttons tied with red thread (whimsical toy family tokens, NOT realistic paper currency), and an open blank cream stitched notebook. Soft out-of-focus background with honey-amber bokeh lamp lights, a small green potted leaf plant by a sunlit window, and warm wood shelves. Generous uncluttered space behind the counter center and in the lower foreground for interactive sprites. Tactile velvet, brushed brass, warm walnut, and felt textures, strictly ZERO text, ZERO signs, ZERO garbled Chinese or English characters."
+    },
+    {
+      "id": "scene_herbal_desk",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_herbal_desk.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [],
+      "prompt": "Warm Tactile Plush Storybook miniature stop-motion diorama scene of a peaceful cozy miniature herbal study desk beside a sunlit warm-wood window, 16:9 wide framing, strictly EMPTY with ZERO characters, ZERO birds, ZERO plush toys, ZERO people. A clean low warm-walnut wooden study desk bathed in soft golden afternoon light through sheer white curtains. Neatly arranged along the left and back edges of the desk are six cute round clear glass apothecary jars with cork stoppers filled with recognizable gentle everyday dried botanicals (dried orange tangerine peel slices, tiny golden osmanthus blossoms, plump red jujube dates, fresh green mint leaves, white chrysanthemum flowers, and ruby red goji berries — each jar has a tiny blank round pastel botanical sticker with a simple flower/leaf icon and ZERO letters or text!), a warm handmade matte cream clay teapot with two miniature ceramic teacups letting out wisps of gentle warm steam, a tiny wooden scoop, a stitched linen dried-herb sachet, and an open handmade cotton-paper sketchbook showing delicate hand-drawn botanical leaf illustrations (ZERO text). Generous clean open space on the right side of the desk and center foreground for a character and interactive tea-making cards. Warm honey lighting, tactile wood, ceramic, glass, and paper textures, strictly ZERO text, ZERO garbled words, ZERO characters."
+    },
+    {
+      "id": "scene_photo_studio",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_photo_studio.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [],
+      "prompt": "Warm Tactile Plush Storybook cozy miniature home photo-studio set for taking a cherished family group portrait, 16:9 symmetrical wide framing, strictly EMPTY with ZERO characters, ZERO plush toys, ZERO people. Soft warm ivory-cream textured backdrop wall decorated across the upper arch with a sweet handmade felt triangle bunting garland in butter-yellow, powder ice-blue, warm coral, and cream, accompanied by a delicate string of glowing warm-gold miniature fairy star lights casting dreamy soft amber bokeh circles at the upper corners. Centered in the lower-mid ground sits a wide, super-plush chunky cream knitted sofa draped with a cozy cream-and-honey plaid knit throw blanket and two plump round textured cushions tucked politely at the far left and right armrests, resting on a soft woven beige rug. Very clean, balanced, wide-open central sofa and rug area designed specifically for freely arranging 7 family characters for a group photo. Soft flattering warm golden studio lamp illumination, cozy storybook charm, strictly ZERO text, ZERO signs, ZERO characters."
+    },
+    {
+      "id": "scene_starry_clouds",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\01_形象设计\\scenes\\scene_starry_clouds.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [],
+      "prompt": "Warm Tactile Plush Storybook serene dreamy night sky above soft clouds, 16:9 wide painterly stop-motion storybook backdrop, strictly EMPTY with ZERO characters, ZERO silhouettes, ZERO human figures, ZERO magic circles, ZERO text. Deep tranquil midnight navy blue (#13223F) at the top smoothly transitioning into twilight cloud blue (#263C66) near the horizon. Billowing, ultra-soft, cotton-wool and felted-fleece textured clouds drift gently along the bottom quarter of the frame like a cozy handmade storybook cloud sea. The upper and central sky sparkles with delicate hand-painted warm starlight gold (#F8DF9C) stars, faint glowing stardust trails, and a gentle crescent glow. Far down through a soft parting in the lower clouds shines a tiny, tender, warm honey-gold light glow evoking the distant warm lamp window of a loving home below. Vast, calm, uncluttered deep blue sky in the center designed to hold floating interactive golden stars and heartfelt letters. Deeply moving, peaceful, tender storybook atmosphere, strictly ZERO characters, ZERO silhouettes, ZERO text, ZERO watermarks."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>抱抱一家：暖灯假日</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F6B25E'/%3E%3Ccircle cx='32' cy='28' r='14' fill='%23FFF7DC'/%3E%3Crect x='27' y='42' width='10' height='8' rx='3' fill='%236B4A35'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Main Responsive 16:9 Storybook Stage -->
+  <div id="game-viewport">
+    <div id="game-stage" class="stage-living">
+      <!-- Dynamic Scene Background Layer -->
+      <div id="scene-bg-layer">
+        <div id="scene-bg-fallback" class="scene-bg-fallback"></div>
+        <img id="scene-bg-img" alt="" class="scene-bg-img" />
+        <div class="warm-lamp-vignette"></div>
+        <div class="paper-grain-overlay"></div>
+      </div>
+
+      <!-- Ambient Floating Warm Motes / Stardust Canvas -->
+      <canvas id="ambient-canvas"></canvas>
+
+      <!-- Global Top HUD Bar -->
+      <header id="top-hud" class="top-hud hidden">
+        <div class="hud-left">
+          <button id="btn-back-hub" class="plush-btn plush-btn-sm hidden" title="回到暖灯客厅">
+            <span class="btn-ico">🏠</span><span>回到客厅</span>
+          </button>
+          <div id="hud-location-pill" class="hud-pill">
+            <span class="lamp-dot"></span>
+            <span id="hud-location-name">暖灯客厅大厅</span>
+          </div>
+        </div>
+
+        <div class="hud-center">
+          <div id="hud-progress-strip" class="hud-progress-strip">
+            <button id="hud-stars-btn" class="hud-stat-chip star-chip" title="云端星光信笺">
+              <span>✨</span><span id="hud-stars-count">0 / 8</span>
+            </button>
+            <div class="hud-stat-chip coin-chip" title="钱虎银行暖心币">
+              <span class="gold-coin-ico">币</span><span id="hud-coins-count">0</span>
+            </div>
+            <div class="hud-stat-chip badge-chip" title="今日假日印章">
+              <span>🐾</span><span id="hud-badges-count">0 / 4</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-right">
+          <button id="btn-open-album" class="plush-btn plush-btn-icon" title="家庭图鉴与章节进度">📖</button>
+          <button id="btn-toggle-bgm" class="plush-btn plush-btn-icon" title="背景音乐开关">🎵</button>
+          <button id="btn-toggle-sfx" class="plush-btn plush-btn-icon" title="音效开关">🔊</button>
+          <button id="btn-fullscreen" class="plush-btn plush-btn-icon" title="全屏切换">⛶</button>
+        </div>
+      </header>
+
+      <!-- Screen 0: Title Cover Screen -->
+      <section id="screen-title" class="game-screen active">
+        <div class="title-layout">
+          <div class="title-plush-parade" id="title-plush-parade"></div>
+          <div class="title-card paper-card">
+            <div class="title-eyebrow">抱抱一家 · 绒绒暖灯企划</div>
+            <h1 class="title-main">抱抱一家：暖灯假日</h1>
+            <p class="title-sub">一盏暖灯，七只绒绒，和八封云端悄悄写下的星光信</p>
+            <p class="title-welcome">午后暖灯已经点亮啦。客厅地毯软乎乎的，钱虎银行刚挂好招牌，小小趴的陈皮桂花茶正冒着热气——快推开门，陪抱抱一家过一个暖融融的假日吧。</p>
+            <div class="title-actions">
+              <button id="btn-start-game" class="plush-btn plush-btn-primary plush-btn-lg">
+                <span>✨ 点亮暖灯 · 开始假日</span>
+              </button>
+              <button id="btn-continue-game" class="plush-btn plush-btn-warm plush-btn-lg hidden">
+                <span>🏡 继续上次的假日</span>
+              </button>
+            </div>
+            <div class="title-footer-row">
+              <button id="btn-reset-save" class="text-link-btn hidden">重新开始一段新假日</button>
+              <span class="title-tip">免登录即点即玩 · 建议开启温柔音乐体验最佳</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen 1: Living Room Hub (5 Cozy Corners + Starry Window) -->
+      <section id="screen-hub" class="game-screen">
+        <!-- Starry Window Button (Top Right Floating Moon/Stars) -->
+        <button id="hub-star-window" class="star-window-portal" title="抬头看看夜空的云端星光">
+          <div class="star-portal-glow"></div>
+          <div class="star-portal-icon">🌙</div>
+          <div class="star-portal-label">
+            <strong>云端星光信笺</strong>
+            <span id="hub-star-badge">已点亮 0/8 颗星</span>
+          </div>
+          <span id="hub-star-unread" class="unread-dot hidden"></span>
+        </button>
+
+        <!-- Interactive Character Layer in Living Room -->
+        <div id="hub-characters-layer" class="hub-characters-layer"></div>
+
+        <!-- 5 Interactive Cozy Corner Hotspots Dock -->
+        <div class="hub-corners-dock" id="hub-corners-dock">
+          <button class="corner-card" data-target="bank">
+            <div class="corner-badge" id="badge-bank">未打卡</div>
+            <div class="corner-icon">🏦</div>
+            <div class="corner-info">
+              <h3>钱虎银行</h3>
+              <p>今日营业 · 盖爪印算暖账</p>
+            </div>
+          </button>
+
+          <button class="corner-card" data-target="herbal">
+            <div class="corner-badge" id="badge-herbal">未打卡</div>
+            <div class="corner-icon">🍵</div>
+            <div class="corner-info">
+              <h3>百草寻香</h3>
+              <p>小小趴的暖心花草茶书桌</p>
+            </div>
+          </button>
+
+          <button class="corner-card" data-target="theater">
+            <div class="corner-badge" id="badge-theater">未打卡</div>
+            <div class="corner-icon">🎭</div>
+            <div class="corner-info">
+              <h3>客厅剧场</h3>
+              <p>妹姑别打我！传家宝大戏</p>
+            </div>
+          </button>
+
+          <button class="corner-card" data-target="schedule">
+            <div class="corner-badge" id="badge-schedule">未打卡</div>
+            <div class="corner-icon">☀️</div>
+            <div class="corner-info">
+              <h3>小太阳日程</h3>
+              <p>王抱抱的急救排程挑战</p>
+            </div>
+          </button>
+
+          <button class="corner-card corner-card-photo" data-target="photo">
+            <div class="corner-badge badge-always">随时摆拍</div>
+            <div class="corner-icon">📷</div>
+            <div class="corner-info">
+              <h3>暖灯照相馆</h3>
+              <p>全家坐近一点 · 导出PNG</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Ambient Living Room Greeting Banner -->
+        <div id="hub-narration-bar" class="hub-narration-bar">
+          <span class="narr-speaker" id="hub-narr-speaker">暖灯客厅</span>
+          <span class="narr-text" id="hub-narr-text">午后的暖灯刚亮起来，点一点客厅里的家人聊聊天，或者挑一个温馨角落开始今天的假日吧！</span>
+        </div>
+      </section>
+
+      <!-- Screen 2: Minigame 1 - Qianhu Bank -->
+      <section id="screen-bank" class="game-screen">
+        <div id="bank-root" class="module-root"></div>
+      </section>
+
+      <!-- Screen 3: Minigame 2 - Xiaoxiaopa Herbal Desk -->
+      <section id="screen-herbal" class="game-screen">
+        <div id="herbal-root" class="module-root"></div>
+      </section>
+
+      <!-- Screen 4: Minigame 3 - Living Room Theater -->
+      <section id="screen-theater" class="game-screen">
+        <div id="theater-root" class="module-root"></div>
+      </section>
+
+      <!-- Screen 5: Minigame 4 - Wangbaobao Emergency Schedule -->
+      <section id="screen-schedule" class="game-screen">
+        <div id="schedule-root" class="module-root"></div>
+      </section>
+
+      <!-- Screen 6: Warm Lamp Photo Studio -->
+      <section id="screen-photo" class="game-screen">
+        <div id="photo-root" class="module-root"></div>
+      </section>
+
+      <!-- Screen 7: Starry Cloud Letters (Player-Only Perspective) -->
+      <section id="screen-stars" class="game-screen">
+        <div id="stars-root" class="module-root"></div>
+      </section>
+
+      <!-- Family Journal & Chapter Select Modal -->
+      <div id="modal-journal" class="modal-backdrop hidden">
+        <div class="modal-paper paper-card">
+          <div class="modal-header">
+            <h2>📖 暖灯假日手账 · 家人档案与进度</h2>
+            <button id="btn-close-journal" class="plush-btn plush-btn-icon">✕</button>
+          </div>
+          <div id="journal-body" class="modal-body"></div>
+        </div>
+      </div>
+
+      <!-- Toast Notification Banner (e.g., Star Unlocked!) -->
+      <div id="toast-container" class="toast-container"></div>
+    </div>
+  </div>
+
+  <!-- Optional inline export bundle for file:// PNG photo studio export (loaded gracefully if present) -->
+  <script src="js/photo_export_bundle.js"></script>
+  <!-- Game Scripts (Zero fetch() / Zero ES Module CORS issues on file://) -->
+  <script src="js/assets_registry.js"></script>
+  <script src="js/audio_engine.js"></script>
+  <script src="js/story_data.js"></script>
+  <script src="js/minigame_bank.js"></script>
+  <script src="js/minigame_herbal.js"></script>
+  <script src="js/minigame_theater.js"></script>
+  <script src="js/minigame_schedule.js"></script>
+  <script src="js/photo_studio.js"></script>
+  <script src="js/starry_letters.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

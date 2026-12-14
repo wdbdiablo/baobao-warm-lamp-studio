@@ -1,0 +1,71 @@
+{
+  "batch": "film_shots_3B_S09_to_S16",
+  "items": [
+    {
+      "id": "S09",
+      "title": "王抱抱心虚停半拍的憨萌反差",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S09.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S09_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Heartwarming humorous medium two-shot on the cozy living room rug, strictly matching the TWO plush characters and exact relative sizes in the cast reference image. On the LEFT, Wang Baobao (王抱抱) — large chunky light warm tan uneven terry-pile plush dog keeping his FULL VERY wide thick rounded-rectangular muzzle, HUGE horizontally-oval black matte fabric nose, broad long hanging brick-red cloth tongue, and long flat floppy ears (CRITICAL: do NOT shrink his muzzle or nose!) — lowers and tilts his big furry head slightly, glancing sheepishly sideways with his small dark oval fabric eyes while resting his big black-tipped paws bashfully together. On the RIGHT, smaller upright black-and-offwhite plush mother puffin (distinct turquoise/blue-green eye ring, gentle fond relaxed smile gaze with ZERO angry brows, massive red-yellow-lightgray closed bill, long black drooping wings, orange three-lobed feet) tilts her head warmly with loving amusement. Authentic dad-larger-than-mom plush scale, cozy warm afternoon honey glow, ZERO text.",
+      "guardrails": "王抱抱保持完整宽厚大口鼻+大横黑鼻+长红舌绝不缩水；puffin蓝绿眼圈温柔含笑无怒眉。"
+    },
+    {
+      "id": "S10",
+      "title": "小小趴捧着小笔记乖巧献策",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S10.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S10_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Tender warm close-up strictly matching Xiao Xiaopa in the reference image, sitting sweetly beside a low walnut tea table on the soft rug. Xiao Xiaopa is the tiniest, compact, plump rounded egg-shaped black-and-white soft fluffy plush baby puffin little sister (NOT tall like mother) with fluffy white cheeks, a DISTINCT NARROW BLACK NECK COLLAR LINE cleanly separating her white face from her fluffy white oval belly, short tucked flat black wings, tiny stubby rounded orange fabric feet, glossy round black pupil with a distinct BURNT-ORANGE / AMBER iris ring (CRITICAL: NEVER turquoise/blue-green!), and closed rounded wedge bill with WARM ORANGE front marked by TWO FINE YELLOW embroidered nested inverted-U curved pinstripe lines plus broad DARK CHARCOAL GRAY rear base (NEVER red front, NEVER wide yellow band). With her tiny black wings she earnestly holds a simple plain kraft-paper botanical notebook (minimal hand-drawn dried leaf sketch, ZERO garbled text), wearing NO doctor coat and NO stethoscope. Beside her on the low wood table sits a warm cream ceramic teapot emitting delicate curling steam wisps and a tiny wooden dish holding dried tangerine peel and golden osmanthus blossoms. Healing golden lamp glow, ZERO text.",
+      "guardrails": "小小趴橙褐眼圈（绝非蓝绿！）、橙嘴两条细黄倒U弧线+宽深灰嘴根、白脸下窄黑颈线、小巧圆润小橙脚；不穿医生白大褂、书页无乱码字。"
+    },
+    {
+      "id": "S11",
+      "title": "小小趴暖心夸赞，妹姑与小毛斗笑颜和好",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S11.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S11_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Heartwarming medium three-shot on the cream living room rug, strictly matching the THREE plush characters and exact faithful relative sizes in the cast reference image. In the CENTER, tiny compact plump fluffy black-and-white baby puffin Xiao Xiaopa (小小趴 — burnt-orange eye rings, warm orange bill with two fine yellow curved pinstripes and dark charcoal base, distinct narrow black neck collar line, tiny orange feet, clearly much smaller than her aunt and brother) tilts her little head smiling gently. On the RIGHT, larger big-headed Chinese-red short velour plush tiger girl Qian Huhu (钱虎虎 — black '王', two yellow forehead dots, chubby butter-yellow cheeks, happy embroidered eyes, two tiny white fangs, wearing yellow tiger-face shoulder bag, gold satin round medallion beside her) beams happily while extending a bright colorful paper-wrapped fruit candy toward Xiao Maodou. On the LEFT, compact-faced light-tan terry-pile plush puppy Xiao Maodou (小毛斗 — plump rounded cheeks, vertical black nose, closed thin stitched smile, thin red cord with ONE clear transparent waterdrop pendant resting neatly on his chest, zero glow) smiles happily while handing his dried tangerine peel gently toward little sister Xiao Xiaopa. Warm afternoon sunlight, joyful harmony, ZERO text.",
+      "guardrails": "严格体现小小趴娇小体量+橙褐眼圈橙灰黄线嘴+窄黑颈线；钱虎虎中国红大圆头两颗小虎牙；小毛斗紧凑圆脸闭嘴唯一透明水滴在胸前。"
+    },
+    {
+      "id": "S12",
+      "title": "暖灯下的陈皮茶香与奶奶的温柔招手",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S12.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S12_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Cozy golden early-evening medium wide shot of the warm-lit living room, strictly matching the FOUR plush characters and exact relative scales in the cast reference image. On the plush ivory knit sofa under the glowing cream-yellow floor lamp (right side): handmade humanoid plush doll Bobo Ge (波波哥 — black side-parted short hair, thick dark brows, closed stitched smile, cornflower-blue torso/sky-blue sleeves/dark navy cuffs cashmere crewneck, charcoal trousers) sits warmly smiling, while beside him handmade humanoid plush doll Beibei Ji (焙焙鸡 — chin-length black bob hair, delicate champagne-gold round wire glasses, warm crescent smiling eyes and stitched tooth-band smile, icy powder-blue vertical-rib half-high mock turtleneck cashmere sweater, charcoal trousers, cream cloth shoes) scoots kindly to make extra room and beckons gently forward with one soft beige mitten hand. In front on the left beside the low wooden tea table with steaming miniature ceramic teacups, chunky light-tan terry plush dog Wang Baobao (wide muzzle, horizontal black nose, long brick-red tongue) and smaller upright black-and-white plush puffin (turquoise eye ring, gentle warm gaze, huge red-yellow-lightgray closed bill, long black wings) turn smiling warmly toward the sofa. Rich honey lamplight, ZERO text.",
+      "guardrails": "波波哥/焙焙鸡严格V0.1脸+V0.2羊绒衫毛绒布偶；王抱抱宽口鼻横黑鼻长红舌；puffin蓝绿眼圈柔和带笑。"
+    },
+    {
+      "id": "S14",
+      "title": "夜深暖灯与安静依偎的绒绒们",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S14.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S14_cast.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Quiet deeply peaceful late-night living room scene lit only by a soft dim amber night-lamp glow, strictly matching the TWO plush dogs and exact dad-vs-son distinction in the cast reference image. In the cozy foreground nestled naturally against knit blankets and sofa cushions in relaxed stuffed-toy resting poses (keep their authentic original plush faces rather than invented closed-eye faces!): on the LEFT, large chunky light-tan terry plush dog Wang Baobao leans softly while clearly retaining ALL his signature features — VERY wide thick rounded-rectangular muzzle, HUGE horizontally-oval black matte fabric nose, small widely-spaced dark oval fabric eyes with tiny low catchlights, long flat floppy ears, open black mouth with broad long brick-red cloth tongue hanging naturally, and black paw tips; snuggled warmly on his RIGHT, slightly smaller Xiao Maodou with his COMPACT plump full cheeks and rounded lower jaw (NOT elongated), large VERTICALLY-oval black fabric nose, closed thin black stitched double-arc smile line (ZERO tongue), small dark fabric eyes, and long flat floppy ears. CRITICAL: Xiao Maodou's thin red cord with EXACTLY ONE plain transparent clear waterdrop pendant rests completely naturally against his tan terry plush chest — ordinary quiet glass reflection only, ZERO glow, ZERO magic light, ZERO beams! In the upper background, parted sheer white curtains open onto a large window revealing a tranquil deep midnight-blue starry night sky and soft evening clouds. Hushed comforting serenity, ZERO text.",
+      "guardrails": "夜深安睡静谧镜头（关口A审核补强）：王抱抱完整保留宽厚大口鼻+偏横大黑鼻+小深布眼+宽长砖红垂舌；小毛斗紧凑圆颊+偏竖大黑鼻+闭嘴细线+胸前唯一无光透明水滴！"
+    },
+    {
+      "id": "S16",
+      "title": "星辰轻眨与永恒的暖灯余韵（纯空镜尾声）",
+      "target_path": "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\S16.png",
+      "aspect_ratio": "16:9",
+      "reference_images": [
+        "d:\\我的坚果云\\抱枕一家\\抱抱一家·绒绒暖灯企划\\02_动画短片\\shots\\_cast_boards\\S16_starry_ref.png"
+      ],
+      "prompt": "Warm Tactile Plush Storybook stop-motion miniature diorama film still, 16:9 widescreen, handcrafted well-loved textile plush world, warm golden honey floor-lamp light and gentle afternoon rim lighting, authentic fabric textures (uneven shaggy looped terry-pile, smooth Chinese-red micro-velour, cuddly soft plush, fine-gauge cashmere knit), shallow cinematic depth of field, zero text, zero garbled characters, zero watermarks. Vast serene wide starry heavens epilogue seen from even higher above soft wool-felt twilight clouds. A tranquil infinite deep midnight-blue sky filled with tiny soft stars, with ONE especially warm, tender starlight-gold star shining gently high in the upper-center sky with a soft comforting halo like a quiet loving smile watching from afar. Far below the soft misty indigo-and-lavender felt clouds, a tiny steady dot of warm honey-amber lamplight glows quietly in the night like a forever-lit family home. Poetic timeless tenderness — PURE EMPTY SKY, ZERO human figures, ZERO ghosts or deities, ZERO magic beams, ZERO pendants, ZERO text.",
+      "guardrails": "纯星空云海诗意空镜；一颗温柔暖金主星高悬，云下一点微弱暖灯守候；零人物、零法阵、零吊坠、零文字。"
+    }
+  ]
+}
